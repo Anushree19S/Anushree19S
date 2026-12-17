@@ -1,7 +1,10 @@
-<h1 align="center">Anushree</h1>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:2f81f7&height=180&section=header&text=Anushree&fontColor=ffffff&fontSize=48&fontAlignY=29&desc=LLM%20Chatbots%20%E2%80%A2%20RAG%20%E2%80%A2%20Intent%20Classification&descSize=17&descAlignY=49" width="100%" alt="Anushree: LLM chatbots, RAG, intent classification"/>
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=600&height=36&lines=LLM+chatbots%2C+RAG+and+intent+classification;RAG+pipelines+with+Milvus;Fine-tuning+with+LoRA+and+QLoRA;Python%2C+PyTorch%2C+React+and+TypeScript" alt="LLM chatbots, RAG and intent classification"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&height=36&lines=Building+LLM+chatbots+end+to+end;RAG+pipelines+with+Milvus;Fine-tuning+with+LoRA+and+QLoRA;Python%2C+PyTorch%2C+React+and+TypeScript" alt="Building LLM chatbots end to end"/>
 </p>
 
 ## About
@@ -48,11 +51,11 @@ I build AI chatbots, from understanding what a user is asking to giving a ground
 <p align="center"><b>AI & LLMs</b><br/><br/>
   <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch, TensorFlow"/>
   <br/>
-  <img src="https://img.shields.io/badge/Transformers-30363D?style=for-the-badge&logo=huggingface&logoColor=white" alt="Transformers"/>
-  <img src="https://img.shields.io/badge/BERT-30363D?style=for-the-badge&logo=google&logoColor=white" alt="BERT"/>
-  <img src="https://img.shields.io/badge/Qwen-30363D?style=for-the-badge" alt="Qwen"/>
-  <img src="https://img.shields.io/badge/LoRA_%2F_QLoRA-30363D?style=for-the-badge" alt="LoRA and QLoRA"/>
-  <img src="https://img.shields.io/badge/Milvus-30363D?style=for-the-badge&logo=milvus&logoColor=white" alt="Milvus"/>
+  <img src="https://img.shields.io/badge/Transformers-1B4F91?style=for-the-badge&logo=huggingface&logoColor=white" alt="Transformers"/>
+  <img src="https://img.shields.io/badge/BERT-1B4F91?style=for-the-badge&logo=google&logoColor=white" alt="BERT"/>
+  <img src="https://img.shields.io/badge/Qwen-1B4F91?style=for-the-badge" alt="Qwen"/>
+  <img src="https://img.shields.io/badge/LoRA_%2F_QLoRA-1B4F91?style=for-the-badge" alt="LoRA and QLoRA"/>
+  <img src="https://img.shields.io/badge/Milvus-1B4F91?style=for-the-badge&logo=milvus&logoColor=white" alt="Milvus"/>
 </p>
 
 <p align="center"><b>Backend & databases</b><br/><br/>
@@ -70,5 +73,10 @@ I build AI chatbots, from understanding what a user is asking to giving a ground
 ## GitHub stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Anushree19S&hide_border=true&background=00000000&ring=8B949E&fire=8B949E&currStreakNum=8B949E&currStreakLabel=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=8B949E" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com?user=Anushree19S&hide_border=true&background=00000000&ring=2F81F7&fire=2F81F7&currStreakNum=2F81F7&currStreakLabel=2F81F7&sideNums=2F81F7&sideLabels=2F81F7&dates=2F81F7&stroke=2F81F7" alt="Contribution streak"/>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:2f81f7&height=90&section=footer" width="100%" alt=""/>
 </p>
