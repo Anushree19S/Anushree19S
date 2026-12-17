@@ -22,7 +22,7 @@ I'm a developer focused on Python, retrieval-augmented generation (RAG) and Reac
 - **RAG**: PDF ingestion, BM25 keyword retrieval, answers grounded in source documents
 - **LLMs**: Claude and OpenAI APIs, plus LoRA fine-tuning with Transformers and PEFT
 - **Frontend**: React with TypeScript and JavaScript, Vite, Tailwind CSS, Radix UI, Motion
-- **Game AI**: guard perception, scent tracking and pathfinding for a 2D stealth game in Unity
+- **Game AI**: guard perception, scent tracking and pathfinding for [zero_trace](https://github.com/Anushree19S/zero_trace-), a 2D stealth game in Unity
 
 ## Tech stack
 
