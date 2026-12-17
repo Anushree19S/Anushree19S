@@ -4,7 +4,10 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&height=36&lines=Building+LLM+chatbots+end+to+end;RAG+pipelines+with+Milvus;Fine-tuning+with+LoRA+and+QLoRA;Python%2C+PyTorch%2C+React+and+TypeScript" alt="Building LLM chatbots end to end"/>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1200&color=1F2328&center=true&vCenter=true&width=600&height=36&lines=Building+LLM+chatbots+end+to+end;RAG+pipelines+with+Milvus;Fine-tuning+with+LoRA+and+QLoRA;Python%2C+PyTorch%2C+React+and+TypeScript"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&height=36&lines=Building+LLM+chatbots+end+to+end;RAG+pipelines+with+Milvus;Fine-tuning+with+LoRA+and+QLoRA;Python%2C+PyTorch%2C+React+and+TypeScript" alt="Building LLM chatbots end to end"/>
+  </picture>
 </p>
 
 ## About
